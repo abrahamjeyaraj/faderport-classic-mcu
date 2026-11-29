@@ -10,7 +10,7 @@ C++ (`cpp/`); ships as a macOS DMG.
 ## Build, test, run
 
 From `cpp/`, run `cmake -B build -DCMAKE_BUILD_TYPE=Release` and `cmake --build build -j$(sysctl -n hw.ncpu)`.
-Run `build/faderport_tray` or `build/faderport_mcu_cli`.
+On macOS open `build/FaderPortMCU.app`, or run `./build/faderport_mcu_cli` (both from `cpp/`).
 
 ## Ground truth
 
